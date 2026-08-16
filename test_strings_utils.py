@@ -15,3 +15,11 @@ def test_is_palindrome_false_case():
 
 def test_reverse_words_simple_sentence():
     assert reverse_words("hola mundo") == "mundo hola"
+
+
+def test_is_palindrome_empty_string():
+    assert is_palindrome("") is True
+
+
+def test_reverse_words_empty_string():
+    assert reverse_words("") == ""
